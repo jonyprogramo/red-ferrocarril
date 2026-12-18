@@ -1,0 +1,8 @@
+*.o
+*.zip
+.venv/
+__pycache__/
+data/raw/
+experimentos
+ferrocarril
+mapa.html

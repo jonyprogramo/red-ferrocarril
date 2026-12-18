@@ -1,0 +1,21 @@
+Tramos en el fichero: 62904
+  tras filtro (tren, troncal, ancho ibérico/UIC/mixto, en servicio o en obras): 28702
+  solo peninsula: 28453
+  estaciones con trenes cuyas vias estan en obras: ['Murcia del Carmen']; vias en obras aceptadas: 15
+  extremos sueltos: 266; cruces en T unidos: 171
+
+===== Red 'completa': 27500 tramos de partida
+  estaciones enganchadas: 758 de 987 (distancia mediana 16 m, maxima 446 m)
+  nodos tras unir piezas: 25970, tramos: 26799
+  componentes conexos: 3 (tamaños [1351, 2, 2]); se conservan 1351 nodos
+  RESULTADO: 1351 nodos (747 estaciones Renfe, 604 nudos), 1542 tramos, 12691 km de via
+  trenes (patrones de paradas distintos): 999
+  estaciones Renfe sin via cercana (229): ['Ribadeo', 'Santa Icía', 'O Alto Do Castiñeiro', 'Piñeiros', 'O Ponto', 'Xuvia', 'Ferrerías', 'Sedes', 'Pedroso de Narón', 'San Sadurniño', 'Lamas', 'Apalla', 'Moeche', 'Labacengos', 'Entrambarrías']
+
+===== Red 'alta_velocidad': 4759 tramos de partida
+  estaciones enganchadas: 42 de 161 (distancia mediana 43 m, maxima 454 m)
+  nodos tras unir piezas: 4638, tramos: 4735
+  componentes conexos: 1 (tamaños [173]); se conservan 173 nodos
+  RESULTADO: 173 nodos (40 estaciones Renfe, 133 nudos), 194 tramos, 2922 km de via
+  trenes (patrones de paradas distintos): 233
+  estaciones Renfe sin via cercana (119): ['Badajoz', 'Montijo', 'Mérida', 'Cáceres', 'Monfragüe', 'Navalmoral de la Mata', 'Oropesa de Toledo', 'Talavera de la Reina', 'Torrijos', 'Leganés', 'Plasencia', 'Miranda de Ebro', 'Bilbao-Intermod. Abando Indalecio Prieto', 'Llodio', 'San Sebastián-Donostia']

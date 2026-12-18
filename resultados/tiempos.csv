@@ -1,0 +1,17 @@
+red,problema,algoritmo,nodos,ms,resultado,coinciden
+alta_velocidad,componentes_conexos,BPP,40,0.00027042,1,1
+alta_velocidad,componentes_conexos,BPA,40,0.00029707,1,1
+alta_velocidad,articulacion,ingenuo,40,0.132144,26,1
+alta_velocidad,articulacion,BPP_nbpp_bajo,40,0.0007462,26,1
+alta_velocidad,todos_los_pares,Dijkstra_basico,40,0.16647,,1
+alta_velocidad,todos_los_pares,Dijkstra_cola,40,0.054103,,1
+alta_velocidad,todos_los_pares,Floyd,40,0.051546,,1
+alta_velocidad,reconstruir_caminos,caminoFloyd,40,0.20758,1560,1
+completa,componentes_conexos,BPP,747,0.00701508,1,1
+completa,componentes_conexos,BPA,747,0.00394194,1,1
+completa,articulacion,ingenuo,747,35.8874,157,1
+completa,articulacion,BPP_nbpp_bajo,747,0.0107624,157,1
+completa,todos_los_pares,Dijkstra_basico,747,504.211,,1
+completa,todos_los_pares,Dijkstra_cola,747,33.4258,,1
+completa,todos_los_pares,Floyd,747,52.5157,,1
+completa,reconstruir_caminos,caminoFloyd,747,137.324,557262,1

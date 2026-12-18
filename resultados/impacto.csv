@@ -1,0 +1,788 @@
+red,estacion,articulacion,componentes,servicios_afectados,con_desvio,sin_ruta,acortados,km_extra_medio
+alta_velocidad,"Burgos-Rosa Manzano",0,1,20,6,0,14,0.0
+alta_velocidad,"Segovia-Guiomar",1,2,54,0,49,5,0.0
+alta_velocidad,"Valladolid-Campo Grande",1,2,49,0,33,16,0.0
+alta_velocidad,"Valdestillas",1,2,45,0,45,0,0.0
+alta_velocidad,"Matapozuelos",1,2,45,0,43,2,0.0
+alta_velocidad,"León",0,1,21,0,0,21,0.0
+alta_velocidad,"Palencia",1,2,26,0,21,5,0.0
+alta_velocidad,"Barcelona-Sants",1,2,68,0,15,53,0.0
+alta_velocidad,"Figueres-Vilafant",0,1,17,0,0,17,0.0
+alta_velocidad,"Girona",1,2,17,0,17,0,0.0
+alta_velocidad,"Guadalajara-Yebes",1,2,70,0,70,0,0.0
+alta_velocidad,"Madrid-Puerta de Atocha",1,2,139,2,46,91,0.0
+alta_velocidad,"Camp de Tarragona",1,2,66,0,62,4,0.0
+alta_velocidad,"Calatayud",1,2,72,0,66,6,0.0
+alta_velocidad,"Zaragoza Delicias",0,1,66,49,0,17,0.4
+alta_velocidad,"Lleida-Pirineus",0,1,43,34,0,9,0.0
+alta_velocidad,"Tardienta",0,1,4,0,0,4,0.0
+alta_velocidad,"Cuenca-Fernando Zóbel",1,2,59,0,59,0,0.0
+alta_velocidad,"Madrid-Chamartín-Clara Campoamor",1,2,74,0,25,49,0.0
+alta_velocidad,"Requena-Utiel",1,2,21,0,15,6,0.0
+alta_velocidad,"València-Joaquín Sorolla",0,1,17,0,0,17,0.0
+alta_velocidad,"Albacete-Los Llanos",1,2,40,2,34,4,0.0
+alta_velocidad,"Villena Alta Velocidad",1,2,34,0,34,0,0.0
+alta_velocidad,"Alicante/Alacant-Terminal",0,1,36,4,0,32,0.0
+alta_velocidad,"Elche/Elx AV",1,2,14,0,14,0,0.0
+alta_velocidad,"Orihuela-Miguel Hernández",1,2,14,0,2,12,0.0
+alta_velocidad,"Beniel",0,1,2,0,0,2,0.0
+alta_velocidad,"Puertollano",1,2,51,0,48,3,0.0
+alta_velocidad,"Ciudad Real",1,2,51,0,50,1,0.0
+alta_velocidad,"Córdoba-Julio Anguita",1,2,54,4,44,6,0.0
+alta_velocidad,"Villanueva de Córdoba",1,2,48,0,48,0,0.0
+alta_velocidad,"Sevilla-Santa Justa",0,1,22,0,0,22,0.0
+alta_velocidad,"Toledo",0,1,4,0,0,4,0.0
+alta_velocidad,"Puente Genil-Herrera",1,2,32,0,32,0,0.0
+alta_velocidad,"Málaga María Zambrano",0,1,21,0,0,21,0.0
+alta_velocidad,"Antequera-Santa Ana",1,2,32,0,30,2,0.0
+alta_velocidad,"Antequera AV",0,1,13,0,0,13,0.0
+alta_velocidad,"A Gudiña-Porta de Galicia",0,1,4,0,0,4,0.0
+alta_velocidad,"Zamora",1,2,8,0,4,4,0.0
+alta_velocidad,"Sanabria AV",1,2,4,0,4,0,0.0
+completa,"Agurain-Salvatierra de Álava",0,1,49,49,0,0,263.0
+completa,"Araia",0,1,49,49,0,0,261.9
+completa,"Nanclares-Langraiz",0,1,49,49,0,0,297.2
+completa,"Manzanos",0,1,49,49,0,0,300.1
+completa,"Alegría-Dulantzi",0,1,49,49,0,0,257.7
+completa,"Vitoria-Gasteiz",0,1,53,45,0,8,216.0
+completa,"Navalperal",0,1,32,32,0,0,318.3
+completa,"Arévalo",0,1,22,22,0,0,99.7
+completa,"Ávila",0,1,35,26,0,9,220.4
+completa,"Las Navas del Marqués",0,1,32,32,0,0,313.4
+completa,"Guimorcondo",0,1,32,32,0,0,306.0
+completa,"Herradón-La Cañada",0,1,32,32,0,0,293.5
+completa,"Villaquirán",0,1,51,51,0,0,0.2
+completa,"Pancorbo",0,1,45,45,0,0,729.2
+completa,"Burgos-Rosa Manzano",0,1,53,43,0,10,545.0
+completa,"Briviesca",0,1,45,45,0,0,709.1
+completa,"Miranda de Ebro",0,1,70,44,0,26,287.5
+completa,"La Puebla de Arganzón",0,1,49,49,0,0,300.7
+completa,"Tolosa",1,2,27,0,27,0,0.0
+completa,"Hernani-Erdia",1,2,27,0,27,0,0.0
+completa,"Ormáiztegui",1,2,27,0,27,0,0.0
+completa,"Ordizia",1,2,27,0,27,0,0.0
+completa,"Andoain-Centro",1,2,27,0,27,0,0.0
+completa,"Brinkola",1,2,27,0,27,0,0.0
+completa,"Lezo-Rentería",1,2,21,0,21,0,0.0
+completa,"Legazpi",1,2,27,0,27,0,0.0
+completa,"Zumarraga",1,2,27,0,27,0,0.0
+completa,"Tolosa-Centro",1,2,27,0,27,0,0.0
+completa,"Pasaia",1,2,21,0,21,0,0.0
+completa,"San Sebastián-Donostia",1,2,27,0,21,6,0.0
+completa,"Billabona-Zizurkil",1,2,27,0,27,0,0.0
+completa,"Beasain",1,2,27,0,27,0,0.0
+completa,"Irun",0,1,21,0,0,21,0.0
+completa,"Madrid-Ramón y Cajal",0,1,10,10,0,0,0.0
+completa,"San Yago",0,1,32,32,0,0,356.5
+completa,"El Escorial",0,1,32,32,0,0,304.6
+completa,"Mirasierra-Paco de Lucía",1,2,10,0,10,0,0.0
+completa,"Zarzalejo",0,1,32,32,0,0,316.4
+completa,"El Pimpollar",0,1,32,32,0,0,319.9
+completa,"Galapagar-La Navata",0,1,39,39,0,0,325.9
+completa,"Pitis",1,2,11,1,10,0,8.8
+completa,"Pinar de las Rozas",0,1,39,39,0,0,320.2
+completa,"Torrelodones",0,1,39,39,0,0,324.7
+completa,"Las Zorreras-Navalquejigo",0,1,32,32,0,0,354.0
+completa,"Las Matas",0,1,39,39,0,0,324.9
+completa,"Villalba de Guadarrama",1,2,39,32,7,0,300.4
+completa,"Robledo de Chavela",0,1,32,32,0,0,316.0
+completa,"Santa María de la Alameda-Peguerinos",0,1,32,32,0,0,314.1
+completa,"Altsasu",1,2,31,0,27,4,0.0
+completa,"Dueñas",0,1,108,108,0,0,3.2
+completa,"Venta de Baños",0,1,108,106,0,2,679.9
+completa,"Magaz",0,1,21,21,0,0,2.3
+completa,"Quintana del Puente",0,1,51,51,0,0,668.0
+completa,"Corcos-Aguilarejo",0,1,108,108,0,0,4.5
+completa,"Cabezón del Pisuerga",0,1,108,108,0,0,4.4
+completa,"Valdestillas",0,1,52,52,0,0,58.1
+completa,"Viana",0,1,52,52,0,0,2.8
+completa,"Medina del Campo",0,1,66,52,0,14,110.2
+completa,"Cubillas de Santa Marta",0,1,108,108,0,0,4.1
+completa,"Valladolid Universidad",0,1,110,108,0,2,686.4
+completa,"Valladolid-Campo Grande",0,1,140,82,0,58,532.1
+completa,"Pozaldez",0,1,52,52,0,0,42.0
+completa,"Matapozuelos",0,1,52,52,0,0,42.7
+completa,"Cercedilla",1,2,9,0,7,2,0.0
+completa,"Los Negrales",1,2,7,0,7,0,0.0
+completa,"Tablada",1,2,9,0,9,0,0.0
+completa,"Los Molinos-Guadarrama",1,2,7,0,7,0,0.0
+completa,"Alpedrete",1,2,7,0,7,0,0.0
+completa,"Collado Mediano",1,2,7,0,7,0,0.0
+completa,"Los Ángeles de San Rafael",1,2,9,0,9,0,0.0
+completa,"Ortigosa del Monte",1,2,9,0,9,0,0.0
+completa,"Otero-Herreros",1,2,9,0,9,0,0.0
+completa,"Gudillos",1,2,9,0,9,0,0.0
+completa,"San Rafael",1,2,9,0,9,0,0.0
+completa,"Navas de Riofrío-La Losa",1,2,9,0,9,0,0.0
+completa,"El Espinar",1,2,9,0,9,0,0.0
+completa,"Segovia",0,1,9,0,0,9,0.0
+completa,"Cantalapiedra",0,1,18,18,0,0,154.0
+completa,"Moriscos",0,1,18,18,0,0,166.6
+completa,"Salamanca",1,2,25,0,7,18,0.0
+completa,"El Pedroso de la Armuña",0,1,18,18,0,0,157.3
+completa,"Salamanca-La Alamedilla",0,1,7,0,0,7,0.0
+completa,"Gomecello",0,1,18,18,0,0,161.1
+completa,"Pitiegua",0,1,18,18,0,0,164.2
+completa,"Fresno el Viejo",0,1,18,18,0,0,178.2
+completa,"Campillo",0,1,18,18,0,0,169.1
+completa,"El Carpio",0,1,18,18,0,0,168.7
+completa,"San Pedro del Arroyo",0,1,7,7,0,0,154.1
+completa,"Crespos",0,1,7,7,0,0,161.1
+completa,"Cardeñosa de Ávila",0,1,7,7,0,0,152.0
+completa,"Narros del Castillo",0,1,7,7,0,0,159.1
+completa,"San Morales",0,1,7,7,0,0,209.6
+completa,"Aldealengua",0,1,7,7,0,0,207.9
+completa,"Peñaranda de Bracamonte",0,1,7,7,0,0,101.3
+completa,"Villar de Gallimazo",0,1,7,7,0,0,203.4
+completa,"Babilafuente",0,1,7,7,0,0,205.8
+completa,"Llodio",1,2,14,0,14,0,0.0
+completa,"Calahorra",0,1,15,15,0,0,250.6
+completa,"Logroño",0,1,17,4,0,13,162.4
+completa,"Haro",0,1,6,6,0,0,219.2
+completa,"Alfaro",0,1,18,13,0,5,319.6
+completa,"Agoncillo",0,1,15,15,0,0,276.6
+completa,"Rincón de Soto",0,1,15,15,0,0,309.4
+completa,"Alcanadre",0,1,15,15,0,0,268.6
+completa,"Féculas-Navarra",0,1,15,15,0,0,282.9
+completa,"Tudela de Navarra",0,1,62,62,0,0,670.4
+completa,"Cortes de Navarra",0,1,62,62,0,0,705.3
+completa,"Ribaforada",0,1,62,62,0,0,706.9
+completa,"Castejón de Ebro",0,1,65,58,0,7,829.2
+completa,"Bilbao-Intermod. Abando Indalecio Prieto",1,2,14,0,4,10,0.0
+completa,"Bilbao la Concordia",0,1,4,0,0,4,0.0
+completa,"Gallur",0,1,62,62,0,0,708.3
+completa,"Alagón",0,1,46,46,0,0,4.5
+completa,"Cabañas de Ebro",0,1,62,62,0,0,717.3
+completa,"Pedrola",0,1,62,62,0,0,712.9
+completa,"Luceni",0,1,62,62,0,0,710.4
+completa,"Casetas",0,1,58,58,0,0,26.7
+completa,"Altsasu-Pueblo",0,1,30,30,0,0,230.4
+completa,"Marcilla de Navarra",0,1,45,45,0,0,261.2
+completa,"Etxarri-Aranatz",0,1,30,30,0,0,232.7
+completa,"Pamplona/Iruña",0,1,48,27,0,21,110.9
+completa,"Villafranca de Navarra",0,1,45,45,0,0,264.3
+completa,"Uharte-Arakil",0,1,30,30,0,0,217.6
+completa,"Olite-Erriberri",0,1,45,45,0,0,261.8
+completa,"Tafalla",0,1,45,45,0,0,200.4
+completa,"Zorrotza Zorrozgoiti",0,1,4,4,0,0,0.0
+completa,"Ametzola",1,2,4,0,4,0,0.0
+completa,"Basurto Hospital",0,1,4,4,0,0,0.0
+completa,"Las Rozas",0,1,28,28,0,0,20.9
+completa,"Aravaca",0,1,28,28,0,0,21.3
+completa,"Madrid-Príncipe Pío",0,1,28,2,0,26,29.3
+completa,"Pozuelo",0,1,28,28,0,0,21.0
+completa,"Madrid-Puerta de Atocha",0,1,245,86,0,159,19.8
+completa,"Vilanova i la Geltrú",0,1,49,49,0,0,15.4
+completa,"Barcelona-Sants",0,1,131,47,0,84,28.2
+completa,"Barcelona-Passeig de Gràcia",0,1,60,60,0,0,0.2
+completa,"Barcelona Estació de França",0,1,32,0,0,32,0.0
+completa,"Baides",0,1,35,18,0,17,334.5
+completa,"Guadalajara",0,1,28,28,0,0,307.3
+completa,"Azuqueca",0,1,28,28,0,0,385.1
+completa,"Yunquera de Henares",0,1,28,28,0,0,346.5
+completa,"Jadraque",0,1,28,28,0,0,340.8
+completa,"Matillas",0,1,28,28,0,0,344.9
+completa,"Sigüenza",0,1,30,22,0,8,260.3
+completa,"Carrascosa de Henares",0,1,28,28,0,0,357.2
+completa,"Espinosa de Henares",0,1,28,28,0,0,349.5
+completa,"Humanes de Mohernando",0,1,28,28,0,0,345.8
+completa,"Binéfar",0,1,7,4,0,3,210.0
+completa,"Sariñena",0,1,7,7,0,0,206.9
+completa,"Tardienta",1,2,17,7,10,0,190.5
+completa,"Grañén",0,1,7,7,0,0,246.5
+completa,"Monzón-Río Cinca",0,1,7,7,0,0,229.0
+completa,"Juneda",0,1,25,25,0,0,73.5
+completa,"Puigverd de Lleida-Artesa de Lleida",0,1,25,25,0,0,71.2
+completa,"Les Borges Blanques",0,1,25,25,0,0,75.1
+completa,"Lleida-Pirineus",0,1,87,56,0,31,3.1
+completa,"Vinaixa",0,1,25,25,0,0,69.5
+completa,"La Floresta",0,1,25,25,0,0,73.5
+completa,"Soto del Henares",0,1,28,28,0,0,383.7
+completa,"La Garena",0,1,28,28,0,0,384.1
+completa,"Meco",0,1,28,28,0,0,389.1
+completa,"Alcalá de Henares-Universidad",0,1,28,28,0,0,389.7
+completa,"San Fernando de Henares",0,1,28,28,0,0,382.1
+completa,"Torrejón de Ardoz",0,1,28,28,0,0,382.7
+completa,"Alcalá de Henares",0,1,28,28,0,0,361.0
+completa,"Medinaceli",0,1,9,9,0,0,376.5
+completa,"Santa María de Huerta",0,1,13,13,0,0,402.8
+completa,"Arcos de Jalón",0,1,13,9,0,4,382.5
+completa,"Torralba",1,2,19,9,10,0,390.6
+completa,"Nulles-Bràfim",0,1,21,21,0,0,31.7
+completa,"Vilabella",0,1,21,21,0,0,32.7
+completa,"Valls",0,1,21,21,0,0,30.2
+completa,"Roda de Mar",0,1,21,21,0,0,28.6
+completa,"Sant Vicenç de Calders",0,1,49,49,0,0,83.6
+completa,"L'Espluga de Francolí",0,1,25,25,0,0,77.3
+completa,"Vimbodí i Poblet",0,1,25,25,0,0,76.1
+completa,"Vilaverd",0,1,25,25,0,0,80.4
+completa,"Montblanc",0,1,25,25,0,0,76.4
+completa,"La Plana-Picamoixons",0,1,27,25,0,2,88.0
+completa,"La Riba",0,1,25,25,0,0,81.7
+completa,"Salomó",0,1,21,21,0,0,29.3
+completa,"Grisén",0,1,28,28,0,0,28.0
+completa,"Purroy",0,1,20,20,0,0,42.3
+completa,"Morata de Jalón",0,1,20,20,0,0,33.4
+completa,"Morés",0,1,20,20,0,0,44.4
+completa,"Zaragoza-Goya",0,1,110,110,0,0,20.9
+completa,"Zaragoza-Miraflores",0,1,110,91,0,19,18.4
+completa,"Plasencia de Jalón",0,1,103,103,0,0,553.6
+completa,"Ateca",0,1,17,17,0,0,403.5
+completa,"Utebo",0,1,58,58,0,0,25.9
+completa,"Bubierca",0,1,17,17,0,0,411.1
+completa,"Ariza",0,1,17,13,0,4,387.5
+completa,"Terrer",0,1,92,92,0,0,467.2
+completa,"Monreal de Ariza",0,1,13,13,0,0,413.8
+completa,"Salillas de Jalón",0,1,103,103,0,0,555.8
+completa,"Épila",0,1,103,103,0,0,2.2
+completa,"Paracuellos-Sabiñán",0,1,20,20,0,0,44.0
+completa,"Calatayud",0,1,103,88,0,15,407.2
+completa,"Embid de Jalón",0,1,20,20,0,0,34.3
+completa,"Ricla-La Almunia",0,1,24,20,0,4,30.1
+completa,"Cetina",0,1,17,17,0,0,410.7
+completa,"Zaragoza-Portillo",0,1,110,110,0,0,21.5
+completa,"Villanueva de Gállego",0,1,17,17,0,0,208.1
+completa,"Sabiñán",0,1,20,20,0,0,42.8
+completa,"Rueda de Jalón-Lumpiaque",0,1,103,103,0,0,2.1
+completa,"Alhama de Aragón",0,1,17,17,0,0,407.4
+completa,"Calatorao",0,1,24,24,0,0,61.0
+completa,"Zaragoza Delicias",0,1,170,82,0,88,9.6
+completa,"Almazán-Villa",1,2,10,0,7,3,0.0
+completa,"Tardelcuende",1,2,7,0,7,0,0.0
+completa,"Quintana Redonda",1,2,7,0,7,0,0.0
+completa,"Soria",0,1,7,0,0,7,0.0
+completa,"Riglos",1,2,2,0,2,0,0.0
+completa,"Castiello-Pueblo",1,2,2,0,2,0,0.0
+completa,"Ayerbe",1,2,2,0,2,0,0.0
+completa,"Santa María y la Peña",1,2,2,0,2,0,0.0
+completa,"Anzánigo",1,2,2,0,2,0,0.0
+completa,"Villanúa",1,2,2,0,2,0,0.0
+completa,"Jaca",1,2,2,0,2,0,0.0
+completa,"Sabiñánigo",1,2,2,0,2,0,0.0
+completa,"Canfranc",0,1,2,0,0,2,0.0
+completa,"Caldearenas-Aquilué",1,2,2,0,2,0,0.0
+completa,"Les Borges del Camp",0,1,10,10,0,0,411.3
+completa,"Pradell",0,1,10,10,0,0,420.9
+completa,"Reus",0,1,18,16,0,2,72.6
+completa,"Riudecanyes-Botarell",0,1,10,10,0,0,420.9
+completa,"Capçanes",0,1,10,10,0,0,413.4
+completa,"Altafulla-Tamarit",0,1,28,28,0,0,68.8
+completa,"Duesaigües-L'Argentera",0,1,10,10,0,0,420.6
+completa,"Ascó",0,1,10,10,0,0,414.1
+completa,"Torredembarra",0,1,28,28,0,0,68.3
+completa,"Tarragona",0,1,32,28,0,4,57.2
+completa,"Marçà-Falset",0,1,10,10,0,0,411.0
+completa,"Flix",0,1,10,8,0,2,424.6
+completa,"Faió-La Pobla de Massaluca",0,1,8,8,0,0,408.6
+completa,"Riba-roja d'Ebre",0,1,8,8,0,0,414.4
+completa,"Vila-seca",0,1,28,28,0,0,68.3
+completa,"Móra la Nova",0,1,12,8,0,4,402.3
+completa,"La Puebla de Híjar",0,1,6,6,0,0,402.0
+completa,"Samper",0,1,6,6,0,0,372.3
+completa,"Val de Pilas",0,1,8,8,0,0,413.1
+completa,"Quinto",0,1,6,6,0,0,364.6
+completa,"La Zaida-Sástago",0,1,6,6,0,0,396.2
+completa,"Caspe",0,1,8,6,0,2,354.5
+completa,"Fabara",0,1,8,8,0,0,404.6
+completa,"Fuentes de Ebro",0,1,6,6,0,0,372.7
+completa,"Nonaspe",0,1,8,8,0,0,404.7
+completa,"Manresa",0,1,4,2,0,2,303.8
+completa,"Rajadell",0,1,4,4,0,0,305.7
+completa,"Calaf",0,1,4,4,0,0,316.3
+completa,"Sant Martí Sesgueioles",0,1,4,4,0,0,319.4
+completa,"Terrassa Estació del Nord",0,1,2,0,0,2,0.0
+completa,"Sant Vicenç de Castellet",0,1,2,2,0,0,281.3
+completa,"Seguers-Sant Pere Sallavinera",0,1,4,4,0,0,314.2
+completa,"Aguilar de Segarra",0,1,4,4,0,0,320.3
+completa,"Barcelona El Clot",0,1,28,28,0,0,2.1
+completa,"Golmés",0,1,6,6,0,0,333.1
+completa,"Sant Guim de Freixenet",0,1,4,4,0,0,300.6
+completa,"Bellpuig",0,1,6,6,0,0,325.5
+completa,"Castellnou de Seana",0,1,6,6,0,0,331.0
+completa,"Tàrrega",0,1,6,6,0,0,308.0
+completa,"Anglesola",0,1,6,6,0,0,322.7
+completa,"Mollerussa",0,1,6,6,0,0,319.8
+completa,"Bell-lloc d'Urgell",0,1,6,6,0,0,301.6
+completa,"Cervera",0,1,6,4,0,2,291.1
+completa,"La Selva del Camp",0,1,6,6,0,0,67.5
+completa,"Alcover",0,1,6,6,0,0,74.8
+completa,"Figueres-Vilafant",0,1,17,0,0,17,0.0
+completa,"Vilamalla",1,2,8,0,8,0,0.0
+completa,"Sant Celoni",0,1,11,11,0,0,6.2
+completa,"Granollers Centre",0,1,11,11,0,0,7.9
+completa,"Barcelona Sant Andreu",0,1,28,28,0,0,4.9
+completa,"Gualba",0,1,28,28,0,0,50.8
+completa,"Flaçà",0,1,9,8,0,1,27.9
+completa,"Caldes de Malavella",0,1,11,11,0,0,17.5
+completa,"Figueres",1,2,8,0,6,2,0.0
+completa,"Sant Jordi Desvalls",0,1,8,8,0,0,45.7
+completa,"Vilajuïga",1,2,6,0,6,0,0.0
+completa,"Maçanet-Massanes",1,2,28,0,28,0,0.0
+completa,"Sils",0,1,11,11,0,0,28.8
+completa,"Colera",1,2,6,0,6,0,0.0
+completa,"Celrà",0,1,9,9,0,0,46.9
+completa,"Riudellots",0,1,11,11,0,0,26.6
+completa,"Riells i Viabrea-Breda",0,1,28,28,0,0,50.5
+completa,"Camallera",0,1,8,8,0,0,42.9
+completa,"Girona",1,2,28,0,26,2,0.0
+completa,"Llançà",1,2,6,0,6,0,0.0
+completa,"Hostalric",0,1,28,28,0,0,50.1
+completa,"Sant Miquel de Fluvià",0,1,8,8,0,0,43.9
+completa,"Bordils-Juià",0,1,9,9,0,0,50.6
+completa,"Portbou",0,1,6,0,0,6,0.0
+completa,"Fornells de la Selva",0,1,11,11,0,0,27.1
+completa,"Barracas",0,1,9,9,0,0,652.6
+completa,"Segorbe-Ciudad",0,1,9,9,0,0,616.0
+completa,"Calamocha",0,1,14,14,0,0,676.8
+completa,"Navarrete",0,1,15,14,0,1,694.9
+completa,"Cuencabuena",0,1,15,15,0,0,696.1
+completa,"Monreal del Campo",0,1,14,14,0,0,716.7
+completa,"Sarrión",0,1,9,9,0,0,706.1
+completa,"Puebla de Valverde",0,1,9,9,0,0,691.6
+completa,"Rubielos de Mora",0,1,9,9,0,0,719.3
+completa,"Cella",0,1,14,14,0,0,709.3
+completa,"Lechago",0,1,15,15,0,0,698.5
+completa,"Caminreal-Fuentes Claras",0,1,14,14,0,0,749.7
+completa,"Mora de Rubielos",0,1,9,9,0,0,724.3
+completa,"Villahermosa",0,1,23,23,0,0,718.7
+completa,"Ferreruela",0,1,23,15,0,8,691.0
+completa,"Teruel",0,1,14,9,0,5,669.0
+completa,"Torrijo del Campo",0,1,14,14,0,0,751.6
+completa,"Villafranca del Campo",0,1,14,14,0,0,724.7
+completa,"Santa Eulalia del Campo",0,1,14,14,0,0,704.2
+completa,"Sagunt",0,1,44,44,0,0,564.5
+completa,"Villadoz",0,1,23,23,0,0,720.1
+completa,"Badules",0,1,23,23,0,0,720.0
+completa,"Longares",0,1,15,15,0,0,727.1
+completa,"Arañales de Muel",0,1,15,15,0,0,685.2
+completa,"Cariñena",0,1,15,15,0,0,658.7
+completa,"María de Huerva",0,1,15,15,0,0,700.4
+completa,"Villarreal de Huerva",0,1,23,21,0,2,698.5
+completa,"Encinacorba",0,1,23,13,0,10,682.8
+completa,"Vallecas",0,1,5,5,0,0,28.8
+completa,"Asamblea de Madrid-Entrevías",0,1,5,5,0,0,9.2
+completa,"Vicálvaro",0,1,5,5,0,0,29.5
+completa,"El Pozo",0,1,5,5,0,0,12.5
+completa,"Coslada",0,1,5,5,0,0,0.9
+completa,"Santa Eugenia",0,1,5,5,0,0,30.0
+completa,"La Gineta",0,1,37,37,0,0,351.9
+completa,"La Roda de Albacete",0,1,37,37,0,0,316.4
+completa,"Albacete-Los Llanos",0,1,71,51,0,20,311.1
+completa,"Villarrobledo",0,1,37,37,0,0,330.2
+completa,"Minaya",0,1,37,37,0,0,348.0
+completa,"Almansa",0,1,24,24,0,0,132.5
+completa,"La Encina",0,1,24,24,0,0,155.3
+completa,"Socuéllamos",0,1,37,37,0,0,337.3
+completa,"Campo de Criptana",0,1,37,37,0,0,349.3
+completa,"Alcázar de San Juan",0,1,67,53,0,14,329.1
+completa,"Madrid-Chamartín-Clara Campoamor",0,1,183,30,0,153,84.7
+completa,"Madrid-Nuevos Ministerios",0,1,95,94,0,1,0.7
+completa,"Castillejo-Añover",0,1,43,43,0,0,243.6
+completa,"Aranjuez",0,1,43,43,0,0,187.1
+completa,"Villacañas",0,1,43,43,0,0,201.5
+completa,"Quero",0,1,43,43,0,0,255.5
+completa,"Tembleque",0,1,43,43,0,0,224.7
+completa,"Villasequilla",0,1,43,43,0,0,206.9
+completa,"El Romeral",0,1,43,43,0,0,226.9
+completa,"Massanassa",0,1,40,40,0,0,322.8
+completa,"La Pobla Llarga",0,1,40,40,0,0,314.8
+completa,"Silla",0,1,40,40,0,0,311.9
+completa,"Xàtiva",1,2,40,36,4,0,196.5
+completa,"Catarroja",0,1,40,40,0,0,322.2
+completa,"Lenova-Manuel",0,1,40,40,0,0,314.0
+completa,"València-Estació del Nord",0,1,73,7,0,66,0.0
+completa,"Alzira",0,1,40,40,0,0,314.9
+completa,"Algemesí",0,1,40,40,0,0,313.6
+completa,"Alfafar-Benetússer",0,1,40,40,0,0,322.4
+completa,"Carcaixent",0,1,40,40,0,0,314.9
+completa,"Benifaió",0,1,40,40,0,0,312.7
+completa,"València-La Font de Sant Lluís",0,1,44,44,0,0,981.5
+completa,"Hellín",0,1,5,5,0,0,105.8
+completa,"Cieza",0,1,5,5,0,0,137.9
+completa,"Murcia del Carmen",0,1,36,10,0,26,53.9
+completa,"Archena-Fortuna",0,1,5,5,0,0,160.7
+completa,"Caudete",0,1,36,36,0,0,151.5
+completa,"Sant Vicent Centre",0,1,40,40,0,0,134.9
+completa,"Elda-Petrer",0,1,40,40,0,0,119.2
+completa,"Novelda-Aspe",0,1,40,40,0,0,135.1
+completa,"Villena",0,1,46,30,0,16,128.9
+completa,"Sax",0,1,40,40,0,0,166.0
+completa,"Alicante/Alacant-Terminal",0,1,75,17,0,58,0.0
+completa,"Universidad de Alicante",0,1,40,40,0,0,154.7
+completa,"Torrellano",0,1,17,17,0,0,55.0
+completa,"Crevillente",0,1,17,17,0,0,60.4
+completa,"Sant Gabriel",0,1,17,17,0,0,50.5
+completa,"Elche/Elx-Parc",0,1,17,17,0,0,48.0
+completa,"Elche/Elx-Carrús",0,1,17,17,0,0,61.6
+completa,"Callosa de Segura-Cox",0,1,29,29,0,0,0.3
+completa,"San Isidro-Albatera-Catral",0,1,29,29,0,0,310.7
+completa,"Orihuela-Miguel Hernández",0,1,29,29,0,0,267.1
+completa,"Beniel",0,1,29,29,0,0,294.1
+completa,"València-Joaquín Sorolla",0,1,21,2,0,19,0.0
+completa,"Cocentaina",1,2,4,0,4,0,0.0
+completa,"Alcoi",0,1,4,0,0,4,0.0
+completa,"Agres",1,2,4,0,4,0,0.0
+completa,"La Pobla del Duc",1,2,4,0,4,0,0.0
+completa,"Agullent",1,2,4,0,4,0,0.0
+completa,"Bufalí",1,2,4,0,4,0,0.0
+completa,"Montaberner",1,2,4,0,4,0,0.0
+completa,"Albaida",1,2,4,0,4,0,0.0
+completa,"Ontinyent",1,2,4,0,4,0,0.0
+completa,"Genovés",1,2,4,0,4,0,0.0
+completa,"Benigànim",1,2,4,0,4,0,0.0
+completa,"Torre-Pacheco",1,2,12,0,12,0,0.0
+completa,"Balsicas-Mar Menor",1,2,12,0,12,0,0.0
+completa,"Cartagena",0,1,12,0,0,12,0.0
+completa,"Salou-Port Aventura",0,1,4,0,0,4,0.0
+completa,"Castelló de la Plana",0,1,35,31,0,4,595.3
+completa,"Vila-Real",0,1,35,35,0,0,710.4
+completa,"Benicàssim",0,1,31,31,0,0,630.7
+completa,"Orpesa",0,1,31,31,0,0,620.5
+completa,"Alcalá de Chivert",0,1,31,31,0,0,610.3
+completa,"Torreblanca",0,1,31,31,0,0,617.7
+completa,"Almassora",0,1,35,35,0,0,722.0
+completa,"Almenara",0,1,35,35,0,0,709.7
+completa,"Burriana-Alquerías Niño Perdido",0,1,35,35,0,0,714.0
+completa,"Benicarló-Peñíscola",0,1,31,31,0,0,615.7
+completa,"Moncofa",0,1,35,35,0,0,709.9
+completa,"Chilches/Xilxes",0,1,35,35,0,0,709.7
+completa,"Nules la Villavella",0,1,35,35,0,0,704.7
+completa,"Vinaròs",0,1,33,21,0,12,586.5
+completa,"La Llosa",0,1,35,35,0,0,711.0
+completa,"Ulldecona-Alcanar-La Sénia",0,1,23,23,0,0,590.8
+completa,"Cambrils",0,1,25,25,0,0,588.5
+completa,"Camarles-Deltebre",0,1,25,25,0,0,608.9
+completa,"L'Ampolla-El Perelló-Deltebre",0,1,25,25,0,0,601.6
+completa,"L'Aldea-Amposta-Tortosa",1,2,29,15,14,0,478.4
+completa,"L'Ametlla de Mar",0,1,25,25,0,0,595.8
+completa,"L'Hospitalet de l'Infant",0,1,25,25,0,0,593.0
+completa,"València-Cabanyal",0,1,44,44,0,0,969.2
+completa,"Albuixech",0,1,44,44,0,0,974.0
+completa,"El Puig",0,1,44,44,0,0,974.0
+completa,"Puçol",0,1,44,44,0,0,973.4
+completa,"Roca-Cúper",0,1,44,44,0,0,974.0
+completa,"Les Valls",0,1,35,35,0,0,709.6
+completa,"Massalfassar",0,1,44,44,0,0,974.7
+completa,"Camp-redó",1,2,14,0,14,0,0.0
+completa,"Tortosa",0,1,14,4,0,10,0.0
+completa,"Madrid-Recoletos",0,1,94,94,0,0,0.2
+completa,"Puerto Real",1,2,49,0,49,0,0.0
+completa,"Cádiz-Estadio",1,2,49,0,49,0,0.0
+completa,"Segunda Aguada",1,2,49,0,49,0,0.0
+completa,"Jerez de la Frontera",1,2,49,0,49,0,0.0
+completa,"Aeropuerto de Jerez",1,2,49,0,49,0,0.0
+completa,"Puerto de Santa María",1,2,49,0,49,0,0.0
+completa,"San Fernando-Bahía Sur",1,2,49,0,49,0,0.0
+completa,"Cádiz",0,1,49,0,0,49,0.0
+completa,"Valdepeñas",0,1,16,16,0,0,346.7
+completa,"Almuradiel-Viso del Marqués",0,1,16,16,0,0,323.4
+completa,"Santa Cruz de Mudela",0,1,16,16,0,0,376.3
+completa,"Manzanares",0,1,40,40,0,0,418.9
+completa,"Cinco Casas",0,1,40,40,0,0,321.6
+completa,"Posadas",0,1,50,50,0,0,141.4
+completa,"Villa del Río",0,1,44,37,0,7,304.8
+completa,"Córdoba-Julio Anguita",0,1,136,109,0,27,270.4
+completa,"Palma del Río",0,1,50,38,0,12,169.4
+completa,"Villarrubia de Córdoba",0,1,124,117,0,7,183.6
+completa,"Campus Universitario de Rabanales",0,1,117,111,0,6,383.2
+completa,"El Higuerón",0,1,124,124,0,0,428.8
+completa,"Alcolea de Córdoba",0,1,111,105,0,6,373.0
+completa,"Linares-Baeza",0,1,22,16,0,6,311.8
+completa,"Espelúy",0,1,37,37,0,0,368.9
+completa,"Andújar",0,1,37,37,0,0,335.9
+completa,"Vilches",0,1,18,16,0,2,306.2
+completa,"Virgen del Rocío",0,1,61,61,0,0,11.2
+completa,"Dos Hermanas",0,1,61,61,0,0,287.7
+completa,"Los Rosales",0,1,48,48,0,0,166.0
+completa,"Peñaflor",0,1,38,38,0,0,173.1
+completa,"Sevilla-Santa Justa",0,1,106,39,0,67,7.4
+completa,"Utrera",1,2,49,0,49,0,0.0
+completa,"San Bernardo",0,1,61,61,0,0,9.7
+completa,"Lebrija",1,2,49,0,49,0,0.0
+completa,"Las Cabezas de San Juan",1,2,49,0,49,0,0.0
+completa,"Lora del Río",0,1,38,38,0,0,84.8
+completa,"Bellavista",0,1,61,61,0,0,320.2
+completa,"Mengíbar-Artichuela",1,2,51,0,49,2,0.0
+completa,"Jaén",0,1,49,0,0,49,0.0
+completa,"Fiñana",1,2,8,0,8,0,0.0
+completa,"Huercal-Viator",1,2,8,0,8,0,0.0
+completa,"Almería",0,1,8,0,0,8,0.0
+completa,"Gérgal",1,2,8,0,8,0,0.0
+completa,"Gádor",1,2,8,0,8,0,0.0
+completa,"Benalúa de Guadix",1,2,8,0,8,0,0.0
+completa,"Guadix",1,2,8,0,8,0,0.0
+completa,"Moreda",0,1,2,2,0,0,460.4
+completa,"Cabra del Santo Cristo y Alicún",0,1,2,2,0,0,368.1
+completa,"Jódar-Úbeda",0,1,2,2,0,0,354.9
+completa,"Granada",0,1,22,2,0,20,218.3
+completa,"Iznalloz",0,1,6,6,0,0,413.5
+completa,"Antequera-Santa Ana",0,1,53,53,0,0,57.1
+completa,"Almoraima",1,2,6,0,6,0,0.0
+completa,"San Pablo",1,2,6,0,6,0,0.0
+completa,"Setenil",1,2,8,0,8,0,0.0
+completa,"San Roque-La Línea",1,2,6,0,6,0,0.0
+completa,"Jimena de la Frontera",1,2,6,0,6,0,0.0
+completa,"Algeciras",0,1,6,0,0,6,0.0
+completa,"Los Barrios",1,2,6,0,6,0,0.0
+completa,"Benaoján-Montejaque",1,2,6,0,6,0,0.0
+completa,"Gaucín",1,2,6,0,6,0,0.0
+completa,"Cortes de la Frontera",1,2,6,0,6,0,0.0
+completa,"Arriate",1,2,6,0,6,0,0.0
+completa,"Ronda",1,2,8,0,6,2,0.0
+completa,"Bobadilla",1,2,18,10,8,0,58.2
+completa,"Campillos",1,2,8,0,8,0,0.0
+completa,"Almargen-Cañete la Real",1,2,8,0,8,0,0.0
+completa,"Jimera de Líbar",1,2,6,0,6,0,0.0
+completa,"Arahal",0,1,12,12,0,0,249.3
+completa,"Osuna",0,1,12,10,0,2,249.7
+completa,"Pedrera",0,1,10,10,0,0,258.9
+completa,"Marchena",0,1,12,12,0,0,266.7
+completa,"Álora",0,1,15,15,0,0,36.6
+completa,"El Chorro-Caminito del Rey",0,1,15,7,0,8,41.8
+completa,"Las Mellizas",0,1,15,15,0,0,71.5
+completa,"Málaga María Zambrano",0,1,39,0,0,39,0.0
+completa,"Niebla-Puerta del Buey",0,1,8,8,0,0,390.2
+completa,"Villarrasa",0,1,8,8,0,0,395.8
+completa,"La Palma del Condado",0,1,8,8,0,0,307.0
+completa,"Escacena",0,1,8,8,0,0,344.3
+completa,"San Juan del Puerto",0,1,8,8,0,0,388.4
+completa,"Huelva",0,1,13,0,0,13,0.0
+completa,"Benacazón",0,1,8,8,0,0,318.9
+completa,"Carrión de los Céspedes",0,1,8,8,0,0,342.5
+completa,"Badajoz",0,1,22,0,0,22,0.0
+completa,"Fregenal de la Sierra",0,1,3,3,0,0,324.7
+completa,"Jabugo-Galaroza",0,1,5,3,0,2,388.9
+completa,"El Cobujón",0,1,5,5,0,0,401.8
+completa,"El Tamujoso",0,1,5,5,0,0,416.1
+completa,"Gibraleón",0,1,5,5,0,0,380.6
+completa,"Cumbres Mayores",0,1,3,3,0,0,370.3
+completa,"Valdelamusa",0,1,5,5,0,0,397.9
+completa,"Almonaster-Cortegana",0,1,5,5,0,0,401.4
+completa,"Calañas",0,1,5,5,0,0,393.0
+completa,"Belmonte",0,1,5,5,0,0,398.9
+completa,"Los Milanos",0,1,5,5,0,0,399.8
+completa,"Zafra",0,1,15,10,0,5,508.6
+completa,"Llerena",0,1,10,10,0,0,295.8
+completa,"Almendralejo",0,1,12,12,0,0,557.6
+completa,"Fuente del Arco",0,1,12,8,0,4,331.2
+completa,"Calamonte",0,1,12,12,0,0,572.5
+completa,"Los Santos de Maimona",0,1,12,12,0,0,590.8
+completa,"Mérida",0,1,34,26,0,8,176.6
+completa,"Zafra Feria",0,1,12,12,0,0,614.3
+completa,"Villafranca de los Barros",0,1,12,12,0,0,577.4
+completa,"Tocina",0,1,10,10,0,0,371.0
+completa,"Guadalcanal",0,1,10,10,0,0,321.0
+completa,"Villanueva del Río-Minas",0,1,10,10,0,0,336.9
+completa,"Cazalla-Constantina",0,1,10,10,0,0,319.2
+completa,"Pedroso",0,1,10,10,0,0,321.1
+completa,"Almorchón",0,1,8,8,0,0,570.2
+completa,"Valdetorres",0,1,10,10,0,0,581.8
+completa,"Montijo",1,2,22,0,22,0,0.0
+completa,"Garrovilla-Las Vegas",1,2,34,12,22,0,702.1
+completa,"Campanario",0,1,8,8,0,0,555.0
+completa,"Montijo-El Molino",1,2,22,0,22,0,0.0
+completa,"Villanueva de la Serena",0,1,10,8,0,2,580.1
+completa,"Don Benito",0,1,10,10,0,0,580.6
+completa,"Guareña",0,1,10,10,0,0,563.8
+completa,"Cabeza del Buey",0,1,8,6,0,2,557.0
+completa,"Castuera",0,1,8,8,0,0,545.3
+completa,"Guadiana",1,2,22,0,22,0,0.0
+completa,"Puertollano",0,1,72,67,0,5,138.4
+completa,"Guadalmez-Los Pedroches",0,1,6,6,0,0,526.5
+completa,"Almadenejos-Almadén",0,1,6,6,0,0,507.8
+completa,"Ciudad Real",0,1,90,69,0,21,82.2
+completa,"Brazatortas-Veredas",0,1,67,67,0,0,192.8
+completa,"Almagro",0,1,24,24,0,0,334.3
+completa,"Daimiel",0,1,24,24,0,0,334.5
+completa,"Cañaveral",0,1,8,8,0,0,13.3
+completa,"Mirabel",0,1,8,8,0,0,21.0
+completa,"Casatejada",0,1,20,20,0,0,753.1
+completa,"Navalmoral de la Mata",0,1,20,20,0,0,692.5
+completa,"Casas de Millán",0,1,8,8,0,0,27.0
+completa,"Monfragüe",0,1,20,20,0,0,702.5
+completa,"Fuenlabrada",0,1,31,31,0,0,766.3
+completa,"Humanes",0,1,31,31,0,0,769.9
+completa,"Leganés",0,1,31,31,0,0,750.5
+completa,"Oropesa de Toledo",0,1,20,20,0,0,725.6
+completa,"Talavera de la Reina",0,1,25,20,0,5,649.6
+completa,"Illescas",0,1,31,25,0,6,702.7
+completa,"Montearagón",0,1,25,25,0,0,737.8
+completa,"Torrijos",0,1,25,25,0,0,649.5
+completa,"San Vicente de Alcántara",1,2,2,0,2,0,0.0
+completa,"Arroyo de Malpartida",1,2,2,0,2,0,0.0
+completa,"Valencia de Alcántara",0,1,2,0,0,2,0.0
+completa,"Cáceres",1,2,32,16,0,16,560.0
+completa,"Pontevedra",0,1,42,42,0,0,203.3
+completa,"La Robla",1,2,30,0,30,0,0.0
+completa,"El Burgo Ranero",0,1,9,9,0,0,90.5
+completa,"Villamanín",1,2,30,0,30,0,0.0
+completa,"Busdongo",1,2,30,0,30,0,0.0
+completa,"Grajal",0,1,9,9,0,0,144.7
+completa,"La Pola de Gordón",1,2,30,0,30,0,0.0
+completa,"Santa Lucía",1,2,30,0,30,0,0.0
+completa,"Palanquinos",0,1,53,53,0,0,587.8
+completa,"Sahagún",0,1,9,9,0,0,95.5
+completa,"Santas Martas",0,1,9,9,0,0,107.0
+completa,"León",0,1,67,32,0,35,0.4
+completa,"Mieres-Puente",1,2,30,0,30,0,0.0
+completa,"Pola de Lena",1,2,30,0,30,0,0.0
+completa,"Llamaquique",0,1,30,30,0,0,19.8
+completa,"Oviedo",0,1,32,25,0,7,3.1
+completa,"Ujo",1,2,30,0,30,0,0.0
+completa,"Calzada de Asturias",1,2,22,0,22,0,0.0
+completa,"Linares-Congostinas",1,2,30,0,30,0,0.0
+completa,"Campomanes",1,2,30,0,30,0,0.0
+completa,"Gijón-Sanz Crespo",0,1,22,0,0,22,0.0
+completa,"Puente de los Fierros",1,2,30,0,30,0,0.0
+completa,"La Corredoria",0,1,27,25,0,2,21.2
+completa,"Cisneros",0,1,9,9,0,0,123.4
+completa,"Paredes de Nava",0,1,9,9,0,0,115.6
+completa,"Becerril",0,1,53,53,0,0,596.6
+completa,"Villada",0,1,9,9,0,0,105.7
+completa,"Grijota",0,1,53,53,0,0,596.2
+completa,"Palencia",1,2,93,57,19,17,453.8
+completa,"Avilés",0,1,3,0,0,3,0.0
+completa,"Osorno",1,2,19,0,19,0,0.0
+completa,"Mave",1,2,19,0,19,0,0.0
+completa,"Amusco",1,2,19,0,19,0,0.0
+completa,"Herrera de Pisuerga",1,2,19,0,19,0,0.0
+completa,"Aguilar de Campoo",1,2,19,0,19,0,0.0
+completa,"Alar del Rey",1,2,19,0,19,0,0.0
+completa,"Quintanilla de las Torres",1,2,19,0,19,0,0.0
+completa,"Monzón de Campos",1,2,19,0,19,0,0.0
+completa,"Piña",1,2,19,0,19,0,0.0
+completa,"Frómista",1,2,19,0,19,0,0.0
+completa,"Espinosa de Villagonzalo",1,2,19,0,19,0,0.0
+completa,"El Carrión",1,2,19,0,19,0,0.0
+completa,"Maliaño",1,2,17,0,17,0,0.0
+completa,"Torrelavega",1,2,17,0,17,0,0.0
+completa,"Bárcena",1,2,17,0,17,0,0.0
+completa,"Los Corrales de Buelna",1,2,17,0,17,0,0.0
+completa,"Renedo",1,2,17,0,17,0,0.0
+completa,"Reinosa",1,2,17,0,17,0,0.0
+completa,"Valdecilla",1,2,17,0,17,0,0.0
+completa,"Nueva Montaña",1,2,17,0,17,0,0.0
+completa,"Mataporquera",1,2,19,0,17,2,0.0
+completa,"Santander",0,1,17,0,0,17,0.0
+completa,"A Coruña",0,1,38,0,0,38,0.0
+completa,"Cesuras",0,1,6,6,0,0,248.0
+completa,"Betanzos-Infesta",1,2,15,4,11,0,341.5
+completa,"Curtis",0,1,6,6,0,0,254.1
+completa,"Oza Dos Ríos",0,1,6,6,0,0,249.5
+completa,"Cecebre",0,1,13,13,0,0,344.8
+completa,"Elviña-Universidade",0,1,13,13,0,0,356.0
+completa,"Cambre",0,1,13,13,0,0,349.2
+completa,"Piñoi",0,1,6,6,0,0,253.5
+completa,"O Burgo-Santiago",0,1,13,13,0,0,341.4
+completa,"Teixeiro",0,1,6,6,0,0,237.3
+completa,"Veguellina",0,1,20,20,0,0,672.2
+completa,"Villavante",0,1,20,20,0,0,677.1
+completa,"Villadepalos",0,1,14,14,0,0,661.1
+completa,"Torre del Bierzo",0,1,20,20,0,0,674.1
+completa,"Bembibre",0,1,20,20,0,0,654.1
+completa,"La Granja",0,1,20,20,0,0,671.9
+completa,"Toral de los Vados",0,1,14,14,0,0,658.1
+completa,"Brañuelas",0,1,20,20,0,0,659.4
+completa,"Vega-Magaz",0,1,20,20,0,0,675.1
+completa,"San Miguel de las Dueñas",0,1,20,20,0,0,709.7
+completa,"Nistal",0,1,20,20,0,0,692.3
+completa,"Astorga",0,1,20,20,0,0,631.9
+completa,"Barrientos",0,1,20,20,0,0,691.4
+completa,"Quintana-Raneros",0,1,20,20,0,0,677.0
+completa,"Ponferrada",0,1,24,10,0,14,589.8
+completa,"Porqueros",0,1,20,20,0,0,678.1
+completa,"Parga",0,1,6,6,0,0,251.8
+completa,"Montefurado",0,1,14,14,0,0,681.8
+completa,"A Pobra Do Brollón",0,1,14,14,0,0,675.4
+completa,"Baamonde",0,1,6,6,0,0,243.1
+completa,"Guitiriz",0,1,6,6,0,0,242.2
+completa,"Lugo",0,1,12,6,0,6,212.1
+completa,"Rábade",0,1,6,6,0,0,232.7
+completa,"San Clodio-Quiroga",0,1,14,14,0,0,638.9
+completa,"Sarria",0,1,12,12,0,0,225.5
+completa,"Monforte de Lemos",0,1,24,22,0,2,83.5
+completa,"Pedrelo-Céltigos",0,1,12,12,0,0,265.3
+completa,"Vilamartín de Valdeorras",0,1,14,14,0,0,701.9
+completa,"Sobradelo",0,1,14,14,0,0,661.2
+completa,"Quereño",0,1,14,14,0,0,659.2
+completa,"Covas",0,1,14,14,0,0,659.8
+completa,"O Barco de Valdeorras",0,1,14,14,0,0,648.2
+completa,"A Rúa-Petín",0,1,14,14,0,0,669.5
+completa,"Perlío",1,2,11,0,11,0,0.0
+completa,"Miño",1,2,11,0,11,0,0.0
+completa,"Betanzos-Cidade",1,2,11,0,11,0,0.0
+completa,"Virxe Do Mar",1,2,13,0,11,2,0.0
+completa,"Pontedeume",1,2,11,0,11,0,0.0
+completa,"Cabanas",1,2,11,0,11,0,0.0
+completa,"Perbes",1,2,11,0,11,0,0.0
+completa,"Barallobre",1,2,11,0,11,0,0.0
+completa,"San Xoán",1,2,13,0,13,0,0.0
+completa,"Neda",1,2,11,0,11,0,0.0
+completa,"Ferrol",0,1,13,0,0,13,0.0
+completa,"Canaval",0,1,20,20,0,0,292.3
+completa,"San Pedro Do Sil",0,1,20,20,0,0,293.5
+completa,"Areas",0,1,20,20,0,0,293.0
+completa,"Santo Estevo Do Sil",0,1,20,20,0,0,293.1
+completa,"Os Peares",0,1,20,20,0,0,292.8
+completa,"Ourense",0,1,51,24,0,27,174.0
+completa,"Ribadavia",0,1,4,4,0,0,223.2
+completa,"Barra de Miño",0,1,20,20,0,0,291.6
+completa,"Barbantes",0,1,4,4,0,0,232.9
+completa,"Filgueira",0,1,4,4,0,0,240.1
+completa,"Caldelas",0,1,4,4,0,0,259.4
+completa,"Pousa-Crecente",0,1,4,4,0,0,259.9
+completa,"Salvaterra",0,1,4,4,0,0,255.8
+completa,"Frieira",0,1,4,4,0,0,245.5
+completa,"Guillarei",0,1,4,4,0,0,253.3
+completa,"As Neves",0,1,4,4,0,0,253.4
+completa,"Arbo",0,1,4,4,0,0,245.6
+completa,"Redondela",1,2,17,0,17,0,0.0
+completa,"O Porriño",0,1,4,4,0,0,232.2
+completa,"Sela",0,1,4,4,0,0,260.0
+completa,"Vigo-Guixar",0,1,17,0,0,17,0.0
+completa,"Padrón Barbanza",0,1,24,24,0,0,24.0
+completa,"Pontecesures",0,1,24,24,0,0,21.7
+completa,"Vilagarcía de Arousa",0,1,44,42,0,2,176.6
+completa,"Catoira",0,1,24,24,0,0,13.9
+completa,"Nava del Rey",0,1,2,2,0,0,61.4
+completa,"Toro",0,1,2,2,0,0,27.5
+completa,"Zamora",0,1,25,25,0,0,300.3
+completa,"Uxes",0,1,25,25,0,0,299.4
+completa,"Ordes",0,1,25,25,0,0,274.1
+completa,"Santiago de Compostela-Daniel Castelao",0,1,52,39,0,13,153.1
+completa,"Cerceda-Meirama",0,1,25,25,0,0,272.6
+completa,"A Friela-Maside",0,1,4,4,0,0,16.9
+completa,"O Carballiño",0,1,4,2,0,2,29.6
+completa,"O Irixo",0,1,26,26,0,0,117.9
+completa,"Lalín",0,1,2,2,0,0,0.0
+completa,"Linarejos-Pedroso",0,1,15,15,0,0,15.4
+completa,"Ferreruela de Tábara",0,1,15,15,0,0,20.5
+completa,"Cabañas de Aliste",0,1,15,15,0,0,19.4
+completa,"Abejera",0,1,15,15,0,0,22.4
+completa,"Carbajales de Alba",0,1,15,15,0,0,16.9
+completa,"Puebla de Sanabria",0,1,25,23,0,2,477.0
+completa,"Sarracín de Aliste",0,1,15,15,0,0,23.5
+completa,"Osebe",0,1,44,44,0,0,216.2
+completa,"Cesantes",0,1,13,13,0,0,1.4
+completa,"Arcade",0,1,42,42,0,0,254.2
+completa,"Redondela-Picota",0,1,13,13,0,0,269.0
+completa,"Pontevedra Universidad",0,1,42,42,0,0,225.7
+completa,"Portela",0,1,2,2,0,0,0.0
+completa,"Redondela AV",1,2,29,0,29,0,0.0
+completa,"Vigo Urzaiz",0,1,29,0,0,29,0.0
+completa,"Segovia-Guiomar",0,1,89,82,0,7,68.8
+completa,"Guadalajara-Yebes",0,1,75,75,0,0,20.1
+completa,"Camp de Tarragona",0,1,69,69,0,0,0.0
+completa,"Huesca",0,1,10,2,0,8,0.0
+completa,"Cuenca-Fernando Zóbel",0,1,46,46,0,0,41.0
+completa,"Requena-Utiel",0,1,23,17,0,6,110.0
+completa,"Villena Alta Velocidad",0,1,31,31,0,0,9.4
+completa,"Elche/Elx AV",0,1,12,12,0,0,0.0
+completa,"Villanueva de Córdoba",0,1,61,61,0,0,132.6
+completa,"Toledo",0,1,4,0,0,4,0.0
+completa,"Puente Genil-Herrera",0,1,39,39,0,0,11.5
+completa,"Loja",0,1,18,18,0,0,329.9
+completa,"Antequera AV",0,1,22,18,0,4,0.9
+completa,"Plasencia",0,1,16,14,0,2,0.0
+completa,"A Gudiña-Porta de Galicia",0,1,23,23,0,0,18.8
+completa,"Sanabria AV",0,1,10,10,0,0,0.0
