@@ -1,6 +1,6 @@
 # Red ferroviaria española: accidentes y desvíos
 
-Proyecto de la Actividad 4 de Algoritmos y Estructuras de Datos I (Tema 4: Grafos), Universidad de Murcia.
+Proyecto de la Actividad 4 de Algoritmos y Estructuras de Datos I (Tema 4: Grafos).
 
 Modela la red ferroviaria española como un grafo no dirigido con pesos (vías reales del CNIG y servicios de Renfe) y estudia qué ocurre cuando una estación queda cortada por un accidente: puntos de articulación, estaciones aisladas y desvíos de los trenes, tanto por el camino más corto (km) como por el más rápido (tiempo estimado). Los algoritmos están en C++; Python solo prepara los datos y dibuja las gráficas.
 
